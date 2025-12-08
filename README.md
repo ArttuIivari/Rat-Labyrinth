@@ -1,7 +1,7 @@
 # Rat-Labyrinth
 
 
-## Tehty 2 ensimmäistä tehtävää. Tavoitteena 4p.
+## Tehty 2 ensimmäistä tehtävää. Tavoitteena 4p. tarvitsen kuitenkin vähintään 1,5p arvosanan korotukseen.
 
 Toteutus alkaa riviltä 560.
 
