@@ -18,7 +18,7 @@ Kirjoita terminaaliin "g++ Rat-Labyrinth.cpp -o rats -pthread" luodaksesi kään
 - säie-ajo
 
 Niitä ajetaan näin:
-(Kirjoita "process" kohtaan joko process tai "thread". alkuperäis-suoritus runnataan laittamalla "./rats -m original")
 "./rats -m process -n 10 -d 50000000"
+(Kirjoita "process" kohtaan joko process tai "thread". alkuperäis-suoritus runnataan laittamalla "./rats -m original")
 
 -n vivun jälkeen oleva numero on rottien lukumäärä. -d vivun jälkeen tulee viive rottien aloituksen välillä nanosekunteina.
